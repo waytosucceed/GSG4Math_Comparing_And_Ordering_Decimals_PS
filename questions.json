@@ -1,0 +1,271 @@
+{
+  "heading": "GSG4Math_Comparing And Ordering Decimals",
+  "topics": [
+    {
+      "heading": "Comparing And Ordering Decimals",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Compare the two decimals: 4.507 and 4.5070<br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "4.507 is greater than 4.5070" },
+      { "text": "4.5070 is greater than 4.507" },
+      { "text": "Both numbers are equal" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Compare the two decimals: 6.304 and 6.34<br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "6.304 is greater than 6.34" },
+      { "text": "6.34 is greater than 6.304" },
+      { "text": "Both numbers are equal" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Compare the two numbers: 9 and 8.999<br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "9 is greater than 8.999" },
+      { "text": "8.999 is greater than 9" },
+      { "text": "Both numbers are equal" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Compare the two numbers: 7 and 7.001<br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "7 is greater than 7.001" },
+      { "text": "7.001 is greater than 7" },
+      { "text": "Both numbers are equal" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Arrange the following numbers in ascending order:<br><b>3.04, 3.4, 3.004, 3.14</b>"
+    ],
+    "options": [
+      { "text": "3.004, 3.04, 3.14, 3.4" },
+      { "text": "3.04, 3.004, 3.14, 3.4" },
+      { "text": "3.4, 3.14, 3.04, 3.004" },
+      { "text": "3.004, 3.14, 3.04, 3.4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Arrange the following numbers in descending order:<br><b>5.09, 5.9, 5.019, 5.81</b>"
+    ],
+    "options": [
+      { "text": "5.81, 5.9, 5.09, 5.019" },
+      { "text": "5.09, 5.019, 5.81, 5.9" },
+      { "text": "5.019, 5.09, 5.81, 5.9" },
+      { "text": "5.9, 5.81, 5.09, 5.019" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The rainfall recorded was:<br><b>Day 1:</b> 12.4 mm<br><b>Day 2:</b> 12.47 mm<br><b>Day 3:</b> 12.39 mm<br>On which day was the rainfall the highest?"
+    ],
+    "options": [
+      { "text": "Day 1" },
+      { "text": "Day 2" },
+      { "text": "Day 3" },
+      { "text": "All are the same" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The rainfall recorded was:<br><b>Day 1:</b> 9.06 mm<br><b>Day 2:</b> 9.6 mm<br><b>Day 3:</b> 9.006 mm<br>On which day was the rainfall the lowest?"
+    ],
+    "options": [
+      { "text": "Day 1" },
+      { "text": "Day 2" },
+      { "text": "Day 3" },
+      { "text": "All are the same" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The prices of four toys are:<br><b>Shop A:</b> $14.75<br><b>Shop B:</b> $14.705<br><b>Shop C:</b> $14.8<br><b>Shop D:</b> $14.750<br>Which shop has the highest price?"
+    ],
+    "options": [
+      { "text": "Shop D" },
+      { "text": "Shop C" },
+      { "text": "Shop B" },
+      { "text": "Shop A" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The prices of four books are:<br><b>Shop P:</b> $6.009<br><b>Shop Q:</b> $6.9<br><b>Shop R:</b> $6.09<br><b>Shop S:</b> $6.90<br>Which shop has the lowest price?"
+    ],
+    "options": [
+      { "text": "Shop P" },
+      { "text": "Shop Q" },
+      { "text": "Shop R" },
+      { "text": "Shop S" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Which number will become the largest if the digits in the hundredths and thousandths places are interchanged?"
+    ],
+    "options": [
+      { "text": "3.456" },
+      { "text": "3.465" },
+      { "text": "3.546" },
+      { "text": "3.645" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Which number will become the smallest if the digits in the tenths and hundredths places are interchanged?"
+    ],
+    "options": [
+      { "text": "7.34" },
+      { "text": "7.43" },
+      { "text": "7.304" },
+      { "text": "7.403" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Compare the two numbers: 10 and 9.999<br>Which statement is correct?"
+    ],
+    "options": [
+      { "text": "10 is smaller than 9.999" },
+      { "text": "9.999 is smaller than 10" },
+      { "text": "Both numbers are equal" },
+      { "text": "Cannot be compared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Which number will become the largest if the digits in the tenths and hundredths places are interchanged?"
+    ],
+    "options": [
+      { "text": "5.47" },
+      { "text": "5.74" },
+      { "text": "5.407" },
+      { "text": "5.704" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which number will become the smallest if the digits in the hundredths and thousandths places are interchanged?"
+    ],
+    "options": [
+      { "text": "8.256" },
+      { "text": "8.265" },
+      { "text": "8.526" },
+      { "text": "8.652" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Which number will become the largest if the digits in the ones and tenths places are interchanged?"
+    ],
+    "options": [
+      { "text": "3.84" },
+      { "text": "4.38" },
+      { "text": "3.48" },
+      { "text": "8.34" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Which number will become the smallest if the digits in the tenths and hundredths places are interchanged?"
+    ],
+    "options": [
+      { "text": "9.61" },
+      { "text": "9.16" },
+      { "text": "9.601" },
+      { "text": "9.106" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Ethan and Sofia start with the number 6.284.<br><b>Ethan swaps the digits in the tenths and hundredths places.<br>Sofia swaps the digits in the hundredths and thousandths places.</b><br>Whose number is greater?"
+    ],
+    "options": [
+      { "text": "Ethan" },
+      { "text": "Sofia" },
+      { "text": "Both are equal" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Noah and Lina start with the number 3.7095.<br><b>Noah swaps the digits in the ones and tenths places.<br>Lina swaps the digits in the tenths and hundredths places.</b><br>Whose number is the smallest?"
+    ],
+    "options": [
+      { "text": "Noah" },
+      { "text": "Lina" },
+      { "text": "Both are equal" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Amir and Chloe start with the number 8.560.<br><b>Amir swaps the digits in the hundredths and thousandths places.<br>Chloe swaps the digits in the thousandths and hundredths places.</b><br>Chloe says, “Amir and I will get the same number.”<br>Is Chloe correct?"
+    ],
+    "options": [
+      { "text": "Yes, both numbers are the same" },
+      { "text": "No, Amir’s number is greater" },
+      { "text": "No, Chloe’s number is greater" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
